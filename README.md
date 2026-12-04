@@ -66,7 +66,7 @@ declarative `kube: wait-nodes` verb (served out-of-process by
 
 - `charly.yml` — the `k3s-agent:` candy entity and the `k3s-agent-skill:` skill
   entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
